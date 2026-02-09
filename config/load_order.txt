@@ -1,0 +1,17 @@
+# koa_pak_hook load order file
+#
+# Format (semicolon-separated):
+#   priority;mount_point;pak_path;flags
+#
+# Notes:
+# - Lower priority value mounts first.
+# - mount_point is usually /gamebuild or /sound.
+# - pak_path should match the game's virtual path style (starts with '/').
+# - flags defaults to -2 when omitted (patch-like override behavior).
+# - Lines starting with # are comments.
+#
+# Examples:
+100;/gamebuild;/mods/core_fix.pak;-2
+110;/sound;/mods/core_fix.pak;-2
+200;/gamebuild;/mods/rebalance.pak;-2
+300;/gamebuild;/mods/hd_textures.pak;-2
