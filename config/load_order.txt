@@ -11,6 +11,7 @@
 # - Lines starting with # are comments.
 #
 # Examples:
+100;/gamebuild;/mods/script_mod.pak;-2
 100;/gamebuild;/mods/core_fix.pak;-2
 110;/sound;/mods/core_fix.pak;-2
 200;/gamebuild;/mods/rebalance.pak;-2
